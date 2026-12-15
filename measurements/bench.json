@@ -1,0 +1,122 @@
+{
+  "seed": 7,
+  "utterances": 16,
+  "blocks": 21,
+  "frames": 2527,
+  "repeats": 3,
+  "input_bytes": 1310833,
+  "inertia_positive": [
+    4,
+    5,
+    5,
+    7
+  ],
+  "single": {
+    "counts_temporal": {
+      "ct_pt": 11,
+      "ct_ct": 1,
+      "relin": 1,
+      "conjugate": 1,
+      "rot": 13
+    },
+    "response_bytes": 262257,
+    "worst_absolute_error": 5.788464982003916e-06,
+    "median": {
+      "frame_ms": 66.86770892702043,
+      "features_ms": 20.615957910194993,
+      "tail_ms": 6.621208041906357,
+      "temporal_ms": 27.388457907363772,
+      "server_ms": 94.74516590125859
+    },
+    "server_iqr": [
+      91.2267497042194,
+      98.56297972146422
+    ]
+  },
+  "separate": {
+    "counts_temporal": {
+      "ct_pt": 44,
+      "ct_ct": 4,
+      "relin": 4,
+      "conjugate": 4,
+      "rot": 22
+    },
+    "response_bytes": 1049028,
+    "worst_absolute_error": 9.229148109746177e-06,
+    "median": {
+      "frame_ms": 66.86770892702043,
+      "features_ms": 20.615957910194993,
+      "tail_ms": 26.69641701504588,
+      "temporal_ms": 47.563542146235704,
+      "server_ms": 114.8959998972714
+    },
+    "server_iqr": [
+      111.48281209170818,
+      120.29849912505597
+    ]
+  },
+  "real": {
+    "counts_temporal": {
+      "ct_pt": 22,
+      "ct_ct": 1,
+      "relin": 1,
+      "rot": 13
+    },
+    "response_bytes": 262257,
+    "worst_absolute_error": 8.185617287992386e-06,
+    "median": {
+      "frame_ms": 66.86770892702043,
+      "features_ms": 20.615957910194993,
+      "tail_ms": 8.726708125323057,
+      "temporal_ms": 29.454041039571166,
+      "server_ms": 96.81050013750792
+    },
+    "server_iqr": [
+      93.51495746523142,
+      101.26891708932817
+    ]
+  },
+  "signed": {
+    "counts_temporal": {
+      "ct_pt": 11,
+      "ct_ct": 1,
+      "relin": 1,
+      "conjugate": 1,
+      "rot": 13
+    },
+    "response_bytes": 262257,
+    "worst_absolute_error": 9.80419157414758e-06,
+    "median": {
+      "frame_ms": 66.86770892702043,
+      "features_ms": 20.615957910194993,
+      "tail_ms": 6.690124981105328,
+      "temporal_ms": 27.48058270663023,
+      "server_ms": 94.79787480086088
+    },
+    "server_iqr": [
+      91.4898959454149,
+      99.11462513264269
+    ]
+  },
+  "pair": {
+    "counts_temporal": {
+      "ct_pt": 11,
+      "ct_ct": 1,
+      "relin": 1,
+      "rot": 14
+    },
+    "response_bytes": 262257,
+    "worst_absolute_error": 8.705247209306322e-06,
+    "median": {
+      "frame_ms": 66.86770892702043,
+      "features_ms": 20.615957910194993,
+      "tail_ms": 6.663250038400292,
+      "temporal_ms": 27.45199901983142,
+      "server_ms": 94.72016687504947
+    },
+    "server_iqr": [
+      91.21114492882043,
+      98.69133320171386
+    ]
+  }
+}

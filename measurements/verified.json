@@ -1,0 +1,35 @@
+{
+  "seed": 7,
+  "utterances": 1024,
+  "blocks": 1335,
+  "frames": 175288,
+  "elapsed_seconds": 149.28463574987836,
+  "dev_threshold": -0.5375613677325921,
+  "plain": {
+    "predicted": 1071,
+    "matched": 549,
+    "matched_short": 186,
+    "event_f1": 0.3738508682328907
+  },
+  "ckks": {
+    "predicted": 1071,
+    "matched": 549,
+    "matched_short": 186,
+    "event_f1": 0.3738508682328907
+  },
+  "proposals_changed": 0,
+  "intervals_added": 0,
+  "intervals_removed": 0,
+  "max_abs_by_output": [
+    1.6884559365770713e-05,
+    9.47163280695662e-06,
+    6.259820825915696e-06,
+    1.1609679344104507e-05
+  ],
+  "p99_by_output": [
+    4.769831469415576e-06,
+    3.7247455674993593e-06,
+    1.834151724073868e-06,
+    2.184704894347969e-06
+  ]
+}

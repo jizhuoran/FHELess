@@ -1,0 +1,7 @@
+matplotlib==3.11.2
+numpy==2.5.5
+safetensors==0.8.0
+scipy==1.18.1
+seal-python==4.4.0
+soundfile==0.14.0
+torch==2.15.0

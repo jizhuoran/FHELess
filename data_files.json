@@ -1,0 +1,38 @@
+{
+  "dev/bonafide.zip": [
+    286444742,
+    "9ed1da485931a253e88a57fb40c4a0515afdd8ad403bc86699f95a4930a773c6"
+  ],
+  "dev/spoofed.zip": [
+    289488040,
+    "ca3a40a6b74c05334b046b06b88fdee5131e6bc34f2b2dba3ebfb500bc6a0511"
+  ],
+  "eval/bonafide.zip": [
+    800186074,
+    "0a8e7ec4f91ec06f704703614a908da1b95a4588a296712557612f86d945d4d2"
+  ],
+  "eval/spoofed.zip": [
+    807396406,
+    "a80524b43b6cdff899d0e1af57e46c61835df764f0b42688821f4dd051e1347c"
+  ],
+  "segment_labels/dev/dev_seglab_0.02.npy": [
+    76110181,
+    "fdbcf62c777df8e10e4cd7d530f54a77849c614df23e75522be4006ab2df19ed"
+  ],
+  "segment_labels/eval/eval_seglab_0.02.npy": [
+    212487448,
+    "63ff3fd8bffe0c1bb311eaf3e465a33f77e5403635b56bcb2ee23941115b8c1c"
+  ],
+  "segment_labels/train/train_seglab_0.02.npy": [
+    165019468,
+    "809859d69b1e0d3e6a0d2d610a4545a5234dfce79e41ad7c12657e2435061143"
+  ],
+  "train/bonafide.zip": [
+    280167780,
+    "06875992cf0e9507158738179920567aacef55f8ec265f9bed86e9c00a858f7e"
+  ],
+  "train/spoofed.zip": [
+    968529590,
+    "1ddefaf15a020d4f84dc0175c984b371f17369fce7d05377ae241cedc9baa8dc"
+  ]
+}

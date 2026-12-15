@@ -1,0 +1,48 @@
+{
+  "random_seed": 485,
+  "utterances": 8,
+  "blocks": 12,
+  "frames": 1333,
+  "ranks": [
+    12,
+    12,
+    12,
+    12
+  ],
+  "direct": {
+    "outputs": 4,
+    "temporal_counts": {
+      "ct_pt": 22,
+      "ct_ct": 1,
+      "relin": 1,
+      "rot": 14
+    },
+    "response_bytes": 262257,
+    "max_abs": 4.062251957037688e-06,
+    "median_after_rings_ms": 9.42702149040997
+  },
+  "pair": {
+    "outputs": 4,
+    "temporal_counts": {
+      "ct_pt": 11,
+      "ct_ct": 1,
+      "relin": 1,
+      "rot": 14
+    },
+    "response_bytes": 262257,
+    "max_abs": 4.585819909586064e-06,
+    "median_after_rings_ms": 6.594937411136925
+  },
+  "product8": {
+    "outputs": 8,
+    "temporal_counts": {
+      "ct_pt": 22,
+      "ct_ct": 1,
+      "relin": 1,
+      "rot": 13
+    },
+    "response_bytes": 262257,
+    "max_abs": 4.845152390409169e-06,
+    "median_after_rings_ms": 8.797166403383017
+  }
+}
